@@ -1,7 +1,5 @@
 # Hey, I'm Calvin (aka Flourish0x // xo love story)👋
 
-`About Me`
-
 I'm an **19-year-old self-taught developer and music producer** with a passion for technology, programming, and music.
 
 I mainly work with **JavaScript and C#**, building websites, desktop applications, custom tools, APIs, and whatever else catches my interest.
